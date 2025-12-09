@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Registration Form</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <h1>Student Registration</h1>
+
+    <form id="regForm" novalidate>
+
+ 
+        <label for="name">Full Name:</label>
+        <input 
+            type="text" 
+            id="name" 
+            name="name" 
+            required
+            minlength="3"
+            placeholder="Enter your full name">
+
+    
+        <label for="email">Email Address:</label>
+        <input 
+            type="email" 
+            id="email" 
+            name="email" 
+            required
+            placeholder="example@student.com">
+
+
+        <label for="phone">Phone Number:</label>
+        <input 
+            type="tel" 
+            id="phone" 
+            name="phone" 
+            required
+            pattern="[0-9]{10}"
+            placeholder="10-digit phone number">
+
+  
+        <label>Gender:</label>
+        <div class="radio-group">
+            <label><input type="radio" name="gender" value="Male" required> Male</label>
+            <label><input type="radio" name="gender" value="Female"> Female</label>
+            <label><input type="radio" name="gender" value="Other"> Other</label>
+        </div>
+
+      
+        <label for="program">Program of Study:</label>
+        <select id="program" name="program" required>
+            <option value="">-- Select Program --</option>
+            <option value="Computer Science">Computer Science</option>
+            <option value="Information Technology">Information Technology</option>
+            <option value="Business Information Systems">Business Information Systems</option>
+            <option value="Cyber Security">Cyber Security</option>
+            <option value="Software Engineering">Software Engineering</option>
+        </select>
+
+    
+        <label class="consent-label">
+            <input 
+                type="checkbox" 
+                id="consent" 
+                required>
+            I confirm that the information provided is accurate.
+        </label>
+
+        <button type="submit">Register</button>
+    </form>
+
+    <script src="script.js"></script>
+</body>
+</html>
